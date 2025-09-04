@@ -1,0 +1,90 @@
+/* Put any custom CSS styles here.  */
+/* Be sure to delete the <style> tag in index.html if you want to use this stylesheet. */
+body {
+  margin: 0;
+  font-family: "Noto Sans", system-ui, -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+    sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+}
+
+* {
+  box-sizing: border-box;
+}
+.con1{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 48px;
+}
+.con1 span{
+  color: rgb(51, 25, 199);
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.con1 h1{
+  font-size: 60px;
+  font-weight: 600;
+  width: 70%;
+  line-height: 60px;
+  margin-bottom: 20px;
+}
+.con1 p{
+  font-weight: 350;
+}
+
+.con2{
+  display: flex;
+  width: 70%;
+  gap: 24px;
+}
+.conl{
+  border-radius: 6px;
+  overflow: hidden;
+  width: 50vw;
+  height: 400px;
+}
+.conl img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.conr{
+  width: 50vw;
+}
+.tile{
+  margin-top: 10px;
+  display: flex;
+  gap: 24px;
+  justify-content: space-around;
+}
+.conr h2{
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.conr p{
+  font-size: 16px;
+  font-weight: 400;
+  color: #3f3e3e;
+  margin-bottom: 40px;
+}
+
+.credits {
+  color: #777;
+  position: fixed;
+  bottom: 24px;
+  left: 24px;
+  font-size: 11px;
+  text-align: center;
+}
+
+.credits a {
+  color: #000;
+  font-weight: bold;
+}
